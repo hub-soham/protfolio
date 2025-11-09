@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SOHAM — Portfolio</title>
+    <meta name="description" content="Personal website showcasing skills, projects, resume, and contact.">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <nav class="nav container" aria-label="Primary">
+        <div class="nav-left">
+            <img src="./asset/profile photo.png" alt="Profile photo" class="nav-profile">
+            <a href="#hero" class="logo">Soham.J.Harke</a>
+        </div>
+        <ul class="nav-list">
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact" class="btn btn-primary">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- <header class="site-header" role="banner">
+        <nav class="nav container" aria-label="Primary">
+            <a href="#hero" class="logo">Soham.J.Harke</a>
+            <ul class="nav-list">
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="btn btn-primary">Contact</a></li>
+            </ul>
+        </nav>
+    </header> -->
+
+    <main id="main">
+        <!-- Hero -->
+        <section id="hero" class="hero container" aria-labelledby="hero-title">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <h1 id="hero-title">Hi, I’m soham</h1>
+                    <p class="lead">
+                        A passionate learner driven by curiosity and challenges, I strive to give my best—whether
+                        building
+                        robots, leading teams, or organizing events—believing true growth comes from stepping out of
+                        comfort
+                        zones and staying consistent
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#resume" class="btn">See Resume</a>
+                    </div>
+                </div>
+                <figure class="hero-figure">
+                    <img src="./asset/my photo.jpeg" alt="Portrait of Your Name" width="460" height="460"
+                        loading="eager">
+                </figure>
+            </div>
+        </section>
+
+        <!-- Resume -->
+        <section id="resume" class="section container" aria-labelledby="resume-title">
+            <h2 id="resume-title">Resume</h2>
+            <div class="resume-grid">
+                <article class="card">
+                    <h3>Education</h3>
+                    <ul class="plain">
+                        <li>
+                            <strong>B.tech</strong>, JPSM's Rajarshri college of Engineering — CGPA 8.2
+                            <div class="meta">Persuing</div>
+                        </li>
+                        <li>
+                            <strong>12th Grade</strong> Marathawada Mitra mandal college of junior science
+                            <div class="meta">Year-2022</div>
+                        </li>
+                        <li>
+                            <strong>10th Grade</strong> Bhonsala Military School Boys,Nashik
+                            <div class="meta">Year-2020</div>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Experience</h3>
+                    <ul class="plain">
+                        <li>
+                            <strong>Head of PR & Curation</strong>, Entrepreneurship Cell
+                            <div class="meta">2024</div>
+                            <p>Led outreach, partnerships, and content curation; organized mentorship and internship
+                                drives.</p>
+                        </li>
+                        <li>
+                            <strong>PR team team lead at TEDxjspmrscoe</strong>
+                            <div class="meta">2025</div>
+                            <p> Speaker selection, idea development, theme alignment,influencer engagement, strategic
+                                messaging, reputation management.</p>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Skills</h3>
+                    <ul class="tags" aria-label="Skills">
+                        <li>C++</li>
+                        <li>Python</li>
+                        <li>Data Structures</li>
+                        <li>Raspberry Pi</li>
+                        <li>Robotics</li>
+                        <li>Web development</li>
+                        <li>Frontend (HTML/CSS)</li>
+                        <li>Figma</li>
+                        <li>Networking</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Highlights</h3>
+                    <ul class="plain">
+                        <li>Capstone: HEXABOT-AI — Multi-terrain hexapod with 18 servos and adaptive gait.</li>
+                        <li>Review paper: ML for robotics automation (under preparation).</li>
+                        <li>Web development: building interactive web pages to help small business grow and have their
+                            own web page</li>
+                        <li> C++:Queue and priority queue implementation </li>
+                        <li>Figma: web design of collage centric placement protal for STUDENT and Placement Cell</li>
+
+                    </ul>
+                    <p><a class="inline-btn" href="#projects">See Capstone project</a></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section container" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img src="./asset/Screenshot 2025-08-24 123859.png" alt="Hexapod robot navigating rough terrain"
+                        width="640" height="360" loading="lazy">
+                    <div class="project-body">
+                        <h3>HEXABOT-AI</h3>
+                        <p>Intelligent hexapod robot for multi-terrain inspection with bio-inspired gait adaptation and
+                            on-board perception.</p>
+                        <ul class="plain">
+                            <li>18 servo actuators, 6-DOF legs</li>
+                            <li>Raspberry Pi control + telemetry</li>
+                        </ul>
+                        <!-- example -->
+                        <!-- <div class="project-links">
+                            <a href="#" class="btn btn-sm">Case Study</a>
+                            <a href="#" class="btn btn-sm">Report</a>
+                        </div> -->
+                        <div class="project-links">
+                            <a href="file:///C:/Users/DELL/OneDrive/Desktop/www/Doc/report.pdf" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-sm">Case Study</a>
+                            <a href="file:///C:/Users/DELL/OneDrive/Desktop/www/Doc/Bhramaar%20(%E0%A4%AD%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%B0)%20%20(1).pdf"
+                                target="_blank" rel="noopener noreferrer" class="btn btn-sm">Report</a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="./asset/first portfolio.png" alt="Smart home dashboard interface concept" width="640"
+                        height="360" loading="lazy">
+                    <div class="project-body">
+                        <h3>Web developmeny</h3>
+                        <p>Developed 2 Frontend pages using core concept of css and html for making attractive frontend
+                            .</p>
+                        <ul class="plain">
+                            <li>P1:My previous Portfolio only using html</li>
+                            <li>P2:Frontend for monitering py hexapod project</li>
+                        </ul>
+                        <!-- <div class="project-links">
+                            <a href="#" class="btn btn-sm"></a>
+                            <a href="#" class="btn btn-sm">Diagrams</a>
+                        </div> -->
+                        <div class="project-links">
+                            <a href="https://gleaming-pastelito-24f245.netlify.app/" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-sm">Project 1</a>
+                            <a href="https://hub-soham.github.io/web-page-for-project-monitoring/" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-sm">Project 2</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <img src="./asset/figma.png" alt="placement portal jpg" width="640" height="360" loading="lazy">
+                    <div class="project-body">
+                        <h3>Centralized Internship & Placement Portal</h3>
+                        <p>Placement Portal
+                            A Unified Platform for Students, Faculty, and Placement Cells</p>
+                        <ul class="plain">
+                            <li>Figma design </li>
+                            <li>Use of proper typography and color selection</li>
+
+                        </ul>
+                        <!-- example -->
+                        <!-- <div class="project-links">
+                            <a href="#" class="btn btn-sm">Case Study</a>
+                            <a href="#" class="btn btn-sm">Report</a>
+                        </div> -->
+                        <div class="project-links">
+                            <a href="https://habit-cat-18296720.figma.site/" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-sm">Preview</a>
+
+                        </div>
+
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section container" aria-labelledby="about-title">
+            <h2 id="about-title">About Me</h2>
+            <div class="about-grid">
+                <p>
+                    I’m someone who believes that progress comes through persistence. From my military school
+                    days that taught me discipline to leading creative teams in college, I’ve learned to balance hard
+                    work with passion. I’m constantly evolving — as a learner, leader, and individual.
+                </p>
+                <p>
+                    Current focus: deployable robotics for inspection, campus-centric platforms for student success, and
+                    embedded ML at the edge. Always exploring better ways to document and scale projects.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section container" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
+            <p>
+                Open to internships, collaborations, and research. The fastest way to reach out is via email or
+                LinkedIn.
+            </p>
+            <div class="socials" aria-label="Social and contact links">
+                <a class="social-link" href="https://www.linkedin.com/in/soham-harke-5424612a0/" target="_blank"
+                    rel="noopener noreferrer" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" role="img" aria-labelledby="liTitle">
+                        <title id="liTitle">LinkedIn</title>
+                        <rect x="1" y="1" width="22" height="22" rx="4" ry="4" fill="currentColor" />
+                        <rect x="4.5" y="9.5" width="3" height="9" fill="#0f1221" />
+                        <circle cx="6" cy="6.5" r="1.6" fill="#0f1221" />
+                        <path
+                            d="M11 9.5h2.8v1.3h.04c.4-.7 1.3-1.5 2.7-1.5 2.9 0 3.4 1.9 3.4 4.3v5h-3v-4.4c0-1.1 0-2.6-1.6-2.6-1.6 0-1.9 1.2-1.9 2.5v4.5H11z"
+                            fill="#0f1221" />
+                    </svg>
+                </a>
+
+                <a class="social-link" href="https://github.com/hub-soham" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" role="img" aria-labelledby="ghTitle">
+                        <title id="ghTitle">GitHub</title>
+                        <path fill="currentColor"
+                            d="M12 .5a11.5 11.5 0 0 0-3.64 22.42c.58.11.8-.25.8-.56v-2.1c-3.27.71-3.96-1.41-3.96-1.41-.53-1.36-1.3-1.73-1.3-1.73-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.11-.76.41-1.27.75-1.56-2.61-.3-5.36-1.31-5.36-5.84 0-1.29.46-2.35 1.2-3.18-.12-.3-.52-1.52.12-3.18 0 0 .99-.32 3.24 1.21a11.2 11.2 0 0 1 5.9 0c2.25-1.53 3.24-1.21 3.24-1.21.64 1.66.24 2.88.12 3.18.74.83 1.2 1.89 1.2 3.18 0 4.54-2.76 5.54-5.39 5.84.42.36.8 1.07.8 2.16v3.2c0 .31.21.67.81.56A11.5 11.5 0 0 0 12 .5z" />
+                    </svg>
+                </a>
+
+                <a class="social-link" href="sohamharke007@gmail.com" aria-label="Email">
+                    <svg viewBox="0 0 24 24" role="img" aria-labelledby="mailTitle">
+                        <title id="mailTitle">Email</title>
+                        <path fill="currentColor"
+                            d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.2l9 5.4 9-5.4V7H3zm18 10V9.3l-8.4 5.05a2 2 0 0 1-2.2 0L2 9.3V17a0 0 0 0 0 0 0h19z" />
+                    </svg>
+                </a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <p>&copy; <span id="year">2025</span> Soham.Jitendra.Harke. All rights reserved.</p>
+            <a href="#hero" class="back-to-top">Back to top ↑</a>
+        </div>
+        <!-- No JS: Update year manually or keep static -->
+    </footer>
+</body>
+
+</html>
